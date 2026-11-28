@@ -409,7 +409,7 @@ TXT,
 
     // Cookie-notice с opt-out (аудит п.8)
     'cookie_aria' => 'Cookie notice',
-    'cookie_text' => 'We use cookies: essential ones for the site to work, and analytics (Yandex.Metrika) to improve the service. Analytics is enabled only with your consent.',
+    'cookie_text' => 'Essential cookies keep the site working. Analytics (Yandex.Metrika) runs only with your consent.',
     'cookie_accept' => 'Accept all',
     'cookie_essential' => 'Essential only',
     'cookie_settings' => 'Cookie settings',
